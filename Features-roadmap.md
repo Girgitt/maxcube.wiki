@@ -1,6 +1,6 @@
 functional:
 * saving temperature setpoint to thermostats
-** by rf_address (dirty version done based on https://github.com/lukasklein/maxcontrol/blob/master/maxcontrol/protocol.py; not pushed yet)
+ * by rf_address (dirty version done based on https://github.com/lukasklein/maxcontrol/blob/master/maxcontrol/protocol.py; not pushed yet)
  * by room, device_name
  * by room (to all thermostats assigned to a room)
  * in manual and auto modes
