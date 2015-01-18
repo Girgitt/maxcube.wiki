@@ -16,5 +16,5 @@ non-functional:
    You basically just have to replace 
   `decoded = BytesIO(base64.decodebytes(encoded))`
     with
-  `decoded = BytesIO(encoded.decode('base64', 'strict'))` in parsers.py but this should be done in a more elegant way.
+  `decoded = BytesIO(encoded.decode('base64', 'strict'))` in parsing.py but this should be done in a more elegant way.
     
